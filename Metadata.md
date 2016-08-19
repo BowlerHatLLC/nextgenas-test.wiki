@@ -23,7 +23,7 @@ The static methods defined on the `nextgenas.test.assert.Assert` class may be us
 
 ## `[Before]`
 
-A method with `[Before]` metadata will be run immediately before every test in the same class. This method should be used to set up variables and other state before a test is run.
+A method with `[Before]` metadata will be run immediately before each individual test in the same class. This method should be used to set up variables and other state required for the test before it is run.
 
 ``` actionscript
 package
@@ -47,7 +47,7 @@ package
 
 ## `[After]`
 
-A method with `[After]` metadata will be run immediately after each test in the same class. This method may be used to clean up after a test, and it will always be called, no matter if the test passed or failed.
+A method with `[After]` metadata will be run immediately after each individual test in the same class. This method may be used to clean up after a test, and it will always be called, no matter if the test passed or failed.
 
 
 ``` actionscript
